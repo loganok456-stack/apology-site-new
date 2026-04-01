@@ -1,0 +1,197 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #fff0f5;
+  font-family: 'Lora', serif;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 20% 20%, #ffd6e7 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, #ffb3d1 0%, transparent 50%);
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* ── Main page ── */
+.page {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 20px 80px;
+  min-height: 100vh;
+}
+
+.envelope-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+/* ── Letter card ── */
+.card {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1.5px solid #f9bdd6;
+  border-radius: 24px;
+  max-width: 600px;
+  width: 100%;
+  padding: 48px 52px;
+  box-shadow: 0 8px 48px rgba(230, 100, 150, 0.1);
+}
+
+.card h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  color: #c23b7a;
+  text-align: center;
+  margin-bottom: 8px;
+  font-style: italic;
+}
+
+.divider {
+  text-align: center;
+  color: #e8a0bf;
+  font-size: 18px;
+  margin: 12px 0 28px;
+  letter-spacing: 8px;
+}
+
+.letter-body {
+  color: #5a3048;
+  font-size: 15.5px;
+  line-height: 1.95;
+}
+
+.letter-body p {
+  margin-bottom: 18px;
+}
+
+.salutation {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 17px;
+  color: #c23b7a;
+  margin-bottom: 22px !important;
+}
+
+.signature {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 20px;
+  color: #c23b7a;
+  margin-top: 28px;
+  text-align: right;
+}
+
+/* ── Forgiveness section ── */
+.question-section {
+  max-width: 600px;
+  width: 100%;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.question-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  color: #c23b7a;
+  font-style: italic;
+  margin-bottom: 28px;
+}
+
+.btn-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70px;
+}
+
+/* ── Buttons ── */
+.btn {
+  border: none;
+  cursor: pointer;
+  font-family: 'Lora', serif;
+  border-radius: 50px;
+  font-weight: 400;
+}
+
+.btn-yes {
+  background: #e91e8c;
+  color: white;
+  font-size: 16px;
+  padding: 14px 36px;
+  box-shadow: 0 4px 20px rgba(233, 30, 140, 0.3);
+}
+
+.btn-no {
+  background: white;
+  color: #c23b7a;
+  border: 1.5px solid #f9bdd6;
+  font-size: 16px;
+  padding: 14px 36px;
+  position: fixed;
+  z-index: 999;
+}
+
+/* ── Thank you page ── */
+.thank-you-page {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.thank-you-page .big-heart {
+  font-size: 72px;
+  margin-bottom: 24px;
+}
+
+.thank-you-page h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  color: #c23b7a;
+  font-style: italic;
+  margin-bottom: 16px;
+}
+
+.thank-you-page p {
+  font-size: 17px;
+  color: #7a4060;
+  max-width: 420px;
+  line-height: 1.85;
+}
+
+/* ── Responsive ── */
+@media (max-width: 520px) {
+  .card {
+    padding: 32px 24px;
+  }
+
+  .card h1 {
+    font-size: 22px;
+  }
+
+  .letter-body {
+    font-size: 14.5px;
+  }
+
+  .thank-you-page h1 {
+    font-size: 28px;
+  }
+}
